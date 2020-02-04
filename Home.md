@@ -1,2 +1,1 @@
-Welcome to the springfox wiki! __BY: MOHAMMED ISRAIL__
-
+Welcome to the springfox wiki! 
